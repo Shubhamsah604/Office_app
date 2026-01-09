@@ -1,0 +1,295 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|c:\\users\\administrator\\source\\repos\\officeapp\\officeapp\\officeapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|solutionrelative:officeapp\\officeapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|c:\\users\\administrator\\source\\repos\\officeapp\\officeapp\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|solutionrelative:officeapp\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|c:\\users\\administrator\\source\\repos\\officeapp\\officeapp\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|solutionrelative:officeapp\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|c:\\users\\administrator\\source\\repos\\officeapp\\officeapp\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|solutionrelative:officeapp\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|c:\\users\\administrator\\source\\repos\\officeapp\\officeapp\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|solutionrelative:officeapp\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|c:\\users\\administrator\\source\\repos\\officeapp\\officeapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|solutionrelative:officeapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|c:\\users\\administrator\\source\\repos\\officeapp\\officeapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|solutionrelative:officeapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|c:\\users\\administrator\\source\\repos\\officeapp\\officeapp\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|solutionrelative:officeapp\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|c:\\users\\administrator\\source\\repos\\officeapp\\officeapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|solutionrelative:officeapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|c:\\users\\administrator\\source\\repos\\officeapp\\officeapp\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|solutionrelative:officeapp\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|c:\\users\\administrator\\source\\repos\\officeapp\\officeapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|solutionrelative:officeapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|c:\\users\\administrator\\source\\repos\\officeapp\\officeapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|solutionrelative:officeapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|c:\\users\\administrator\\source\\repos\\officeapp\\officeapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|solutionrelative:officeapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|c:\\users\\administrator\\source\\repos\\officeapp\\officeapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|solutionrelative:officeapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|c:\\users\\administrator\\source\\repos\\officeapp\\officeapp\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|solutionrelative:officeapp\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|c:\\users\\administrator\\source\\repos\\officeapp\\officeapp\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{93484D59-1821-46E9-9E8B-50E41E80FA05}|OfficeApp\\OfficeApp.csproj|solutionrelative:officeapp\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OfficeApp",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\OfficeApp.csproj",
+              "RelativeDocumentMoniker": "OfficeApp\\OfficeApp.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\OfficeApp.csproj",
+              "RelativeToolTip": "OfficeApp\\OfficeApp.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-24T05:17:03.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "OfficeApp\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "OfficeApp\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T04:17:56.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Program.cs",
+              "RelativeDocumentMoniker": "OfficeApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Program.cs",
+              "RelativeToolTip": "OfficeApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:01:54.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\appsettings.json",
+              "RelativeDocumentMoniker": "OfficeApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\appsettings.json",
+              "RelativeToolTip": "OfficeApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-20T05:06:14.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "OfficeApp\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "OfficeApp\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T05:06:11.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "OfficeApp\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "OfficeApp\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowBYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T05:08:53.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "OfficeApp\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Models\\Department.cs",
+              "RelativeToolTip": "OfficeApp\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:14:07.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\Department\\Create.cshtml",
+              "RelativeDocumentMoniker": "OfficeApp\\Views\\Department\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\Department\\Create.cshtml",
+              "RelativeToolTip": "OfficeApp\\Views\\Department\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T05:26:36.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "OfficeApp\\Views\\Department\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "OfficeApp\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T05:12:43.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "OfficeApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "OfficeApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAIBJwB0AAACDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T05:03:58.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "OfficeApp\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "OfficeApp\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T05:06:10.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "OfficeApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "OfficeApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T04:17:52.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "OfficeApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "OfficeApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:03:19.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "OfficeApp\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "OfficeApp\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T05:05:38.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "OfficeApp\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "OfficeApp\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:03:16.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "OfficeApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\OfficeApp\\OfficeApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "OfficeApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T05:05:37.185Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

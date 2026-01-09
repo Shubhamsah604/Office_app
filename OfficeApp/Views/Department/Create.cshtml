@@ -1,0 +1,15 @@
+﻿
+<br/>
+
+@model Department
+
+<form asp-controller="Department" asp-action="Create">
+	<label asp-for="@Model.Name"></label>
+	<input asp-for="@Model.Name" class="form-control" />
+	<span asp-validation-for="@Model.Name"></span>
+	<br/>
+	<button class="btn btn-primary" type="submit">Create</button>
+</form>
+
+
+
